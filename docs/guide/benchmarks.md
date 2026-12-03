@@ -320,7 +320,7 @@ The structural wall confirms that 68.8% Acc1 is the practical ceiling for onset-
 
 ## 9. Raw Data
 
-Full per-track results are available in [`bench/benchmark_results.tsv`](bench/benchmark_results.tsv) with columns:
+Full per-track results are written to `bench/benchmark_results.tsv` by `bench/run_benchmark.sh` (the file is generated locally and not committed) with columns:
 
 | Column | Description |
 |---|---|
