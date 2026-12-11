@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+type: software
+message: "If you use open-bpm in research, benchmarks, or production documentation, please cite it as below."
+title: "open-bpm"
+abstract: "High-accuracy BPM detection"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/open-bpm"
+url: "https://github.com/fabriziosalmi/open-bpm"
+license: "MIT"
+keywords:
+  - "audio"
+  - "bpm"
+  - "dsp"
+  - "music"
+  - "rust"
+  - "algorithms"
+  - "audio-processing"
+  - "cli"
+  - "tempo"
+  - "audio-dsp"
+  - "music-technology"
+  - "developer-tools"
+  - "open-source"
